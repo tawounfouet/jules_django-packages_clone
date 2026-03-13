@@ -69,4 +69,29 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         }
     });
+
+    // Handling generic Search Inputs focus for the new pages
+    const secondarySearchInputs = document.querySelectorAll('input[type="text"][placeholder*="Search"]');
+
+    secondarySearchInputs.forEach(input => {
+        // Skip the main one handled above
+        if (input.placeholder === "Search Django packages...") return;
+
+        const parentGroup = input.closest('.input-group');
+        if (parentGroup) {
+            const groupText = parentGroup.querySelector('.input-group-text');
+
+            input.addEventListener('focus', () => {
+                if (groupText) groupText.style.borderColor = 'var(--primary)';
+                input.style.borderColor = 'var(--primary)';
+                parentGroup.style.borderColor = 'var(--primary)';
+            });
+
+            input.addEventListener('blur', () => {
+                if (groupText) groupText.style.borderColor = '#dee2e6';
+                input.style.borderColor = '#dee2e6';
+                parentGroup.style.borderColor = '#dee2e6';
+            });
+        }
+    });
 });

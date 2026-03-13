@@ -96,3 +96,29 @@ input.form-control:focus {
 input.form-control {
   border-color: #e5e7eb;
 }
+
+/* Additional Custom Styles for New Pages */
+
+.hover-primary {
+  transition: color 0.2s;
+}
+.hover-primary:hover {
+  color: var(--primary) !important;
+}
+
+.custom-link-hover {
+  transition: opacity 0.2s;
+}
+.custom-link-hover:hover {
+  opacity: 0.8;
+  text-decoration: underline !important;
+}
+
+.cursor-pointer {
+  cursor: pointer;
+}
+
+/* Make sticky-top work with navbar */
+.sticky-top {
+  z-index: 1020;
+}
