@@ -1,0 +1,428 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Django Packages : Reusable apps, sites and tools directory for Django</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <!-- Phosphor Icons for the original icons -->
+    <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.0.3/src/bold/style.css" type="text/css" />
+    <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.0.3/src/regular/style.css" type="text/css" />
+    <!-- Custom CSS -->
+    <link href="style.css" rel="stylesheet">
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="images/favicon.png" />
+  </head>
+  <body class="d-flex flex-column min-vh-100">
+
+    <!-- Header / Navbar -->
+    <header class="sticky-top border-bottom custom-bg-primary text-white">
+        <nav class="navbar navbar-expand-lg py-2">
+            <div class="container px-4">
+                <a class="navbar-brand d-flex align-items-center text-white me-4" href="#">
+                    <img src="images/logo_squares.png" alt="Logo" class="me-2" style="height: 32px; width: auto;">
+                    <span class="fs-5 fw-bold">Django Packages</span>
+                </a>
+
+                <button class="navbar-toggler border-0 text-white" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation" style="padding: 0.5rem; background-color: rgba(255,255,255,0.1);">
+                    <i class="ph-bold ph-list fs-4"></i>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link text-white-50 px-3 py-2 rounded custom-nav-link" href="#">Packages</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white-50 px-3 py-2 rounded custom-nav-link" href="#">Grids</a>
+                        </li>
+                    </ul>
+                    <div class="d-flex">
+                        <a href="#" class="btn btn-outline-light btn-sm fw-semibold d-none d-lg-flex align-items-center justify-content-center px-3" style="height: 36px; border-color: rgba(255,255,255,0.2); background-color: rgba(255,255,255,0.1);">Log In</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="flex-grow-1">
+        <!-- Hero Section -->
+        <section class="py-5 bg-light custom-bg-muted">
+            <div class="container px-4 text-center">
+                <h1 class="display-5 fw-bold mb-4 text-dark">Django Packages</h1>
+                <p class="lead mb-5 mx-auto text-muted" style="max-width: 800px;">
+                    Django Packages is a directory of reusable apps, sites, tools, and more for your Django projects.
+                </p>
+
+                <!-- Search Bar -->
+                <div class="position-relative mx-auto mb-5" style="max-width: 600px;">
+                    <div class="input-group input-group-lg">
+                        <span class="input-group-text bg-white border-end-0 border-2" style="border-radius: 0.5rem 0 0 0.5rem;">
+                            <i class="ph-bold ph-magnifying-glass text-muted fs-5"></i>
+                        </span>
+                        <input type="text" class="form-control border-start-0 border-end-0 border-2 px-0 py-3 fs-5" placeholder="Search Django packages..." style="box-shadow: none;">
+                        <span class="input-group-text bg-white border-start-0 border-2" style="border-radius: 0 0.5rem 0.5rem 0;">
+                            <div class="d-none d-sm-flex align-items-center bg-light rounded px-2 py-1 text-muted border" style="font-size: 0.75rem;">
+                                <span>&#8984; /</span>
+                            </div>
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Category Tags Carousel -->
+                <div class="position-relative mt-4">
+                    <div class="d-flex overflow-hidden category-tags-wrapper" id="category-tags-container">
+                        <div class="d-flex gap-2 py-1 overflow-auto flex-nowrap pb-2 align-items-center mb-0 scroll-container" id="category-tags-container">
+    <a href="/grids/g/ai/" class="btn btn-outline-secondary btn-sm rounded-pill px-3 py-1 text-nowrap fw-semibold border-opacity-50 hover-bg-light" style="font-size: 0.85rem; border-color: #e5e7eb; color: #4b5563;">AI</a>
+    <a href="/grids/g/api/" class="btn btn-outline-secondary btn-sm rounded-pill px-3 py-1 text-nowrap fw-semibold border-opacity-50 hover-bg-light" style="font-size: 0.85rem; border-color: #e5e7eb; color: #4b5563;">API CREATION</a>
+    <a href="/grids/g/activities/" class="btn btn-outline-secondary btn-sm rounded-pill px-3 py-1 text-nowrap fw-semibold border-opacity-50 hover-bg-light" style="font-size: 0.85rem; border-color: #e5e7eb; color: #4b5563;">ACTIVITIES</a>
+    <a href="/grids/g/admin-styling/" class="btn btn-outline-secondary btn-sm rounded-pill px-3 py-1 text-nowrap fw-semibold border-opacity-50 hover-bg-light" style="font-size: 0.85rem; border-color: #e5e7eb; color: #4b5563;">ADMIN STYLING</a>
+    <a href="/grids/g/admin-interface/" class="btn btn-outline-secondary btn-sm rounded-pill px-3 py-1 text-nowrap fw-semibold border-opacity-50 hover-bg-light" style="font-size: 0.85rem; border-color: #e5e7eb; color: #4b5563;">ADMIN INTERFACE</a>
+    <a href="/grids/g/analytics/" class="btn btn-outline-secondary btn-sm rounded-pill px-3 py-1 text-nowrap fw-semibold border-opacity-50 hover-bg-light" style="font-size: 0.85rem; border-color: #e5e7eb; color: #4b5563;">ANALYTICS</a>
+    <a href="/grids/g/asset-managers/" class="btn btn-outline-secondary btn-sm rounded-pill px-3 py-1 text-nowrap fw-semibold border-opacity-50 hover-bg-light" style="font-size: 0.85rem; border-color: #e5e7eb; color: #4b5563;">ASSET MANAGERS</a>
+    <a href="/grids/g/authentication/" class="btn btn-outline-secondary btn-sm rounded-pill px-3 py-1 text-nowrap fw-semibold border-opacity-50 hover-bg-light" style="font-size: 0.85rem; border-color: #e5e7eb; color: #4b5563;">AUTHENTICATION</a>
+    <a href="/grids/g/authorization/" class="btn btn-outline-secondary btn-sm rounded-pill px-3 py-1 text-nowrap fw-semibold border-opacity-50 hover-bg-light" style="font-size: 0.85rem; border-color: #e5e7eb; color: #4b5563;">AUTHORIZATION</a>
+    <a href="/grids/g/auto-complete/" class="btn btn-outline-secondary btn-sm rounded-pill px-3 py-1 text-nowrap fw-semibold border-opacity-50 hover-bg-light" style="font-size: 0.85rem; border-color: #e5e7eb; color: #4b5563;">AUTO-COMPLETE</a>
+    <a href="/grids/g/awards-badges/" class="btn btn-outline-secondary btn-sm rounded-pill px-3 py-1 text-nowrap fw-semibold border-opacity-50 hover-bg-light" style="font-size: 0.85rem; border-color: #e5e7eb; color: #4b5563;">AWARDS AND BADGES</a>
+    <a href="/grids/g/blog/" class="btn btn-outline-secondary btn-sm rounded-pill px-3 py-1 text-nowrap fw-semibold border-opacity-50 hover-bg-light" style="font-size: 0.85rem; border-color: #e5e7eb; color: #4b5563;">BLOG</a>
+    <a href="/grids/g/cms/" class="btn btn-outline-secondary btn-sm rounded-pill px-3 py-1 text-nowrap fw-semibold border-opacity-50 hover-bg-light" style="font-size: 0.85rem; border-color: #e5e7eb; color: #4b5563;">CMS</a>
+    <a href="/grids/g/caching/" class="btn btn-outline-secondary btn-sm rounded-pill px-3 py-1 text-nowrap fw-semibold border-opacity-50 hover-bg-light" style="font-size: 0.85rem; border-color: #e5e7eb; color: #4b5563;">CACHING</a>
+    <a href="/grids/g/calendar/" class="btn btn-outline-secondary btn-sm rounded-pill px-3 py-1 text-nowrap fw-semibold border-opacity-50 hover-bg-light" style="font-size: 0.85rem; border-color: #e5e7eb; color: #4b5563;">CALENDAR</a>
+    <a href="/grids/g/charts/" class="btn btn-outline-secondary btn-sm rounded-pill px-3 py-1 text-nowrap fw-semibold border-opacity-50 hover-bg-light" style="font-size: 0.85rem; border-color: #e5e7eb; color: #4b5563;">CHARTS</a>
+    <a href="/grids/g/chat/" class="btn btn-outline-secondary btn-sm rounded-pill px-3 py-1 text-nowrap fw-semibold border-opacity-50 hover-bg-light" style="font-size: 0.85rem; border-color: #e5e7eb; color: #4b5563;">CHAT</a>
+    <a href="/grids/g/commenting/" class="btn btn-outline-secondary btn-sm rounded-pill px-3 py-1 text-nowrap fw-semibold border-opacity-50 hover-bg-light" style="font-size: 0.85rem; border-color: #e5e7eb; color: #4b5563;">COMMENTING</a>
+    <a href="/grids/g/components/" class="btn btn-outline-secondary btn-sm rounded-pill px-3 py-1 text-nowrap fw-semibold border-opacity-50 hover-bg-light" style="font-size: 0.85rem; border-color: #e5e7eb; color: #4b5563;">COMPONENTS</a>
+    <a href="/grids/g/configuration/" class="btn btn-outline-secondary btn-sm rounded-pill px-3 py-1 text-nowrap fw-semibold border-opacity-50 hover-bg-light" style="font-size: 0.85rem; border-color: #e5e7eb; color: #4b5563;">CONFIGURATION</a>
+    <a href="/grids/g/cookiecutters/" class="btn btn-outline-secondary btn-sm rounded-pill px-3 py-1 text-nowrap fw-semibold border-opacity-50 hover-bg-light" style="font-size: 0.85rem; border-color: #e5e7eb; color: #4b5563;">COOKIECUTTERS</a>
+    <a href="/grids/g/countries/" class="btn btn-outline-secondary btn-sm rounded-pill px-3 py-1 text-nowrap fw-semibold border-opacity-50 hover-bg-light" style="font-size: 0.85rem; border-color: #e5e7eb; color: #4b5563;">COUNTRIES</a>
+    <a href="/grids/g/custom-models/" class="btn btn-outline-secondary btn-sm rounded-pill px-3 py-1 text-nowrap fw-semibold border-opacity-50 hover-bg-light" style="font-size: 0.85rem; border-color: #e5e7eb; color: #4b5563;">CUSTOM MODELS</a>
+    <a href="/grids/g/data-tools/" class="btn btn-outline-secondary btn-sm rounded-pill px-3 py-1 text-nowrap fw-semibold border-opacity-50 hover-bg-light" style="font-size: 0.85rem; border-color: #e5e7eb; color: #4b5563;">DATA TOOLS</a>
+    <a href="/grids/g/deployment/" class="btn btn-outline-secondary btn-sm rounded-pill px-3 py-1 text-nowrap fw-semibold border-opacity-50 hover-bg-light" style="font-size: 0.85rem; border-color: #e5e7eb; color: #4b5563;">DEPLOYMENT</a>
+    <a href="/grids/g/design/" class="btn btn-outline-secondary btn-sm rounded-pill px-3 py-1 text-nowrap fw-semibold border-opacity-50 hover-bg-light" style="font-size: 0.85rem; border-color: #e5e7eb; color: #4b5563;">DESIGN</a>
+    <a href="/grids/g/developer-tools/" class="btn btn-outline-secondary btn-sm rounded-pill px-3 py-1 text-nowrap fw-semibold border-opacity-50 hover-bg-light" style="font-size: 0.85rem; border-color: #e5e7eb; color: #4b5563;">DEVELOPER TOOLS</a>
+    <a href="/grids/g/django-ninja/" class="btn btn-outline-secondary btn-sm rounded-pill px-3 py-1 text-nowrap fw-semibold border-opacity-50 hover-bg-light" style="font-size: 0.85rem; border-color: #e5e7eb; color: #4b5563;">DJANGO NINJA</a>
+    <a href="/grids/g/django-rest-framework/" class="btn btn-outline-secondary btn-sm rounded-pill px-3 py-1 text-nowrap fw-semibold border-opacity-50 hover-bg-light" style="font-size: 0.85rem; border-color: #e5e7eb; color: #4b5563;">DJANGO REST FRAMEWORK</a>
+    <a href="/grids/g/django-cms/" class="btn btn-outline-secondary btn-sm rounded-pill px-3 py-1 text-nowrap fw-semibold border-opacity-50 hover-bg-light" style="font-size: 0.85rem; border-color: #e5e7eb; color: #4b5563;">DJANGO-CMS</a>
+    <a href="/grids/g/document-management/" class="btn btn-outline-secondary btn-sm rounded-pill px-3 py-1 text-nowrap fw-semibold border-opacity-50 hover-bg-light" style="font-size: 0.85rem; border-color: #e5e7eb; color: #4b5563;">DOCUMENT MANAGEMENT</a>
+    <a href="/grids/g/ecommerce/" class="btn btn-outline-secondary btn-sm rounded-pill px-3 py-1 text-nowrap fw-semibold border-opacity-50 hover-bg-light" style="font-size: 0.85rem; border-color: #e5e7eb; color: #4b5563;">ECOMMERCE</a>
+    <a href="/grids/g/email/" class="btn btn-outline-secondary btn-sm rounded-pill px-3 py-1 text-nowrap fw-semibold border-opacity-50 hover-bg-light" style="font-size: 0.85rem; border-color: #e5e7eb; color: #4b5563;">EMAIL</a>
+    <a href="/grids/g/error-handling/" class="btn btn-outline-secondary btn-sm rounded-pill px-3 py-1 text-nowrap fw-semibold border-opacity-50 hover-bg-light" style="font-size: 0.85rem; border-color: #e5e7eb; color: #4b5563;">ERROR HANDLING</a>
+    <a href="/grids/g/feature-flip/" class="btn btn-outline-secondary btn-sm rounded-pill px-3 py-1 text-nowrap fw-semibold border-opacity-50 hover-bg-light" style="font-size: 0.85rem; border-color: #e5e7eb; color: #4b5563;">FEATURE FLIPPING</a>
+    <a href="/grids/g/feed-aggregators/" class="btn btn-outline-secondary btn-sm rounded-pill px-3 py-1 text-nowrap fw-semibold border-opacity-50 hover-bg-light" style="font-size: 0.85rem; border-color: #e5e7eb; color: #4b5563;">FEED AGGREGATORS</a>
+    <a href="/grids/g/feedback/" class="btn btn-outline-secondary btn-sm rounded-pill px-3 py-1 text-nowrap fw-semibold border-opacity-50 hover-bg-light" style="font-size: 0.85rem; border-color: #e5e7eb; color: #4b5563;">FEEDBACK</a>
+    <a href="/grids/g/fields/" class="btn btn-outline-secondary btn-sm rounded-pill px-3 py-1 text-nowrap fw-semibold border-opacity-50 hover-bg-light" style="font-size: 0.85rem; border-color: #e5e7eb; color: #4b5563;">FIELDS</a>
+    <a href="/grids/g/file-managers/" class="btn btn-outline-secondary btn-sm rounded-pill px-3 py-1 text-nowrap fw-semibold border-opacity-50 hover-bg-light" style="font-size: 0.85rem; border-color: #e5e7eb; color: #4b5563;">FILE MANAGERS</a>
+    <a href="/grids/g/filters/" class="btn btn-outline-secondary btn-sm rounded-pill px-3 py-1 text-nowrap fw-semibold border-opacity-50 hover-bg-light" style="font-size: 0.85rem; border-color: #e5e7eb; color: #4b5563;">FILTERS</a>
+    <a href="/grids/g/forms/" class="btn btn-outline-secondary btn-sm rounded-pill px-3 py-1 text-nowrap fw-semibold border-opacity-50 hover-bg-light" style="font-size: 0.85rem; border-color: #e5e7eb; color: #4b5563;">FORMS</a>
+    <a href="/grids/g/forum/" class="btn btn-outline-secondary btn-sm rounded-pill px-3 py-1 text-nowrap fw-semibold border-opacity-50 hover-bg-light" style="font-size: 0.85rem; border-color: #e5e7eb; color: #4b5563;">FORUM</a>
+    <a href="/grids/g/gallery/" class="btn btn-outline-secondary btn-sm rounded-pill px-3 py-1 text-nowrap fw-semibold border-opacity-50 hover-bg-light" style="font-size: 0.85rem; border-color: #e5e7eb; color: #4b5563;">GALLERY</a>
+    <a href="/grids/g/graphql/" class="btn btn-outline-secondary btn-sm rounded-pill px-3 py-1 text-nowrap fw-semibold border-opacity-50 hover-bg-light" style="font-size: 0.85rem; border-color: #e5e7eb; color: #4b5563;">GRAPHQL</a>
+    <a href="/grids/g/i18n/" class="btn btn-outline-secondary btn-sm rounded-pill px-3 py-1 text-nowrap fw-semibold border-opacity-50 hover-bg-light" style="font-size: 0.85rem; border-color: #e5e7eb; color: #4b5563;">INTERNATIONALIZATION</a>
+    <a href="/grids/g/layout/" class="btn btn-outline-secondary btn-sm rounded-pill px-3 py-1 text-nowrap fw-semibold border-opacity-50 hover-bg-light" style="font-size: 0.85rem; border-color: #e5e7eb; color: #4b5563;">LAYOUT</a>
+    <a href="/grids/g/live-views/" class="btn btn-outline-secondary btn-sm rounded-pill px-3 py-1 text-nowrap fw-semibold border-opacity-50 hover-bg-light" style="font-size: 0.85rem; border-color: #e5e7eb; color: #4b5563;">LIVE VIEWS</a>
+    <a href="/grids/g/maintenance-mode/" class="btn btn-outline-secondary btn-sm rounded-pill px-3 py-1 text-nowrap fw-semibold border-opacity-50 hover-bg-light" style="font-size: 0.85rem; border-color: #e5e7eb; color: #4b5563;">MAINTENANCE MODE</a>
+    <a href="/grids/g/managers/" class="btn btn-outline-secondary btn-sm rounded-pill px-3 py-1 text-nowrap fw-semibold border-opacity-50 hover-bg-light" style="font-size: 0.85rem; border-color: #e5e7eb; color: #4b5563;">MANAGERS</a>
+</div>
+
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Categories Cards Section -->
+        <section class="py-5">
+            <div class="container px-4">
+                <div class="row g-4 justify-content-center" id="categories-cards-container">
+
+        <div class="col-12 col-md-6 col-lg-4 col-xl-3">
+            <a href="/categories/apps/" class="card h-100 text-decoration-none border-2 custom-card-hover group">
+                <div class="card-body d-flex flex-column text-center p-4">
+                    <div class="rounded-circle d-flex align-items-center justify-content-center mx-auto mb-4 icon-wrapper bg-blue-subtle text-blue" style="width: 4rem; height: 4rem; transition: background-color 0.2s, color 0.2s;">
+                        <i class="ph-bold ph-package text-2xl"></i>
+                    </div>
+                    <h3 class="h5 fw-bold text-dark mb-3 card-title-hover">Apps</h3>
+                    <p class="card-text text-muted small flex-grow-1 mb-4">Small components used to build projects. An app is anything that is installed by placing in settings.INSTALLED_APPS.</p>
+                    <span class="btn fw-semibold w-100 py-2 btn-secondary-custom">Show Apps (4411)</span>
+                </div>
+            </a>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 col-xl-3">
+            <a href="/categories/other/" class="card h-100 text-decoration-none border-2 custom-card-hover group">
+                <div class="card-body d-flex flex-column text-center p-4">
+                    <div class="rounded-circle d-flex align-items-center justify-content-center mx-auto mb-4 icon-wrapper bg-green-subtle text-green" style="width: 4rem; height: 4rem; transition: background-color 0.2s, color 0.2s;">
+                        <i class="ph-bold ph-grid-nine text-2xl"></i>
+                    </div>
+                    <h3 class="h5 fw-bold text-dark mb-3 card-title-hover">Other</h3>
+                    <p class="card-text text-muted small flex-grow-1 mb-4">Other are not installed by settings.INSTALLED_APPS, are not frameworks or sites but still help Django in some way.</p>
+                    <span class="btn fw-semibold w-100 py-2 btn-secondary-custom">Show Other (795)</span>
+                </div>
+            </a>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 col-xl-3">
+            <a href="/categories/projects/" class="card h-100 text-decoration-none border-2 custom-card-hover group">
+                <div class="card-body d-flex flex-column text-center p-4">
+                    <div class="rounded-circle d-flex align-items-center justify-content-center mx-auto mb-4 icon-wrapper bg-purple-subtle text-purple" style="width: 4rem; height: 4rem; transition: background-color 0.2s, color 0.2s;">
+                        <i class="ph-bold ph-folder text-2xl"></i>
+                    </div>
+                    <h3 class="h5 fw-bold text-dark mb-3 card-title-hover">Projects</h3>
+                    <p class="card-text text-muted small flex-grow-1 mb-4">This is for individual projects such as Django Packages, DjangoProject.com, and others.</p>
+                    <span class="btn fw-semibold w-100 py-2 btn-secondary-custom">Show Projects (248)</span>
+                </div>
+            </a>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 col-xl-3">
+            <a href="/categories/frameworks/" class="card h-100 text-decoration-none border-2 custom-card-hover group">
+                <div class="card-body d-flex flex-column text-center p-4">
+                    <div class="rounded-circle d-flex align-items-center justify-content-center mx-auto mb-4 icon-wrapper bg-orange-subtle text-orange" style="width: 4rem; height: 4rem; transition: background-color 0.2s, color 0.2s;">
+                        <i class="ph-bold ph-archive text-2xl"></i>
+                    </div>
+                    <h3 class="h5 fw-bold text-dark mb-3 card-title-hover">Frameworks</h3>
+                    <p class="card-text text-muted small flex-grow-1 mb-4">Large efforts that combine many python modules or apps. Examples include Django, django-cms, and Mezzanine. Most CMSes fall into this category, and so do storefronts.</p>
+                    <span class="btn fw-semibold w-100 py-2 btn-secondary-custom">Show Frameworks (209)</span>
+                </div>
+            </a>
+        </div>
+
+
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5 bg-white"><div class="container px-4"><div class="row g-4">
+    <div class="col-12 col-md-6 col-lg-4 col-xl-3">
+        <h2 class="h5 fw-bold mb-4">Latest Package Releases</h2>
+        <div class="d-flex flex-column gap-3">
+            <div class="card h-100 border rounded-3 custom-card-hover" style="border-color: #e5e7eb;">
+                <div class="card-body p-3 d-flex flex-column">
+                    <div class="d-flex justify-content-between align-items-start gap-2 mb-2">
+                        <a href="/packages/p/django-email-services/" class="text-primary fw-medium text-decoration-none text-truncate d-block" style="font-size: 0.95rem; color: #0f6240 !important;">django email services</a>
+                        <span class="badge rounded-pill fw-normal" style="background-color: #f3f4f6; color: #374151; border: 1px solid #e5e7eb; font-size: 0.75rem;">1.0.0</span>
+                    </div>
+                    <p class="card-text small text-muted mb-0" style="display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;">Email services for django providing various backends.</p>
+                </div>
+            </div>
+            <div class="card h-100 border rounded-3 custom-card-hover" style="border-color: #e5e7eb;">
+                <div class="card-body p-3 d-flex flex-column">
+                    <div class="d-flex justify-content-between align-items-start gap-2 mb-2">
+                        <a href="/packages/p/ruff/" class="text-primary fw-medium text-decoration-none text-truncate d-block" style="font-size: 0.95rem; color: #0f6240 !important;">ruff</a>
+                        <span class="badge rounded-pill fw-normal" style="background-color: #f3f4f6; color: #374151; border: 1px solid #e5e7eb; font-size: 0.75rem;">0.15.6</span>
+                    </div>
+                    <p class="card-text small text-muted mb-0" style="display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;">An extremely fast Python linter and code formatter, written in Rust.</p>
+                </div>
+            </div>
+            <div class="card h-100 border rounded-3 custom-card-hover" style="border-color: #e5e7eb;">
+                <div class="card-body p-3 d-flex flex-column">
+                    <div class="d-flex justify-content-between align-items-start gap-2 mb-2">
+                        <a href="/packages/p/django-cfg/" class="text-primary fw-medium text-decoration-none text-truncate d-block" style="font-size: 0.95rem; color: #0f6240 !important;">Django-CFG</a>
+                        <span class="badge rounded-pill fw-normal" style="background-color: #f3f4f6; color: #374151; border: 1px solid #e5e7eb; font-size: 0.75rem;">1.7.64</span>
+                    </div>
+                    <p class="card-text small text-muted mb-0" style="display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;">🚀 Django-CFG: Type-Safe Django Configuration Framework with AI-Ready Infrastructure</p>
+                </div>
+            </div>
+            <div class="card h-100 border rounded-3 custom-card-hover" style="border-color: #e5e7eb;">
+                <div class="card-body p-3 d-flex flex-column">
+                    <div class="d-flex justify-content-between align-items-start gap-2 mb-2">
+                        <a href="/packages/p/django-modern-rest/" class="text-primary fw-medium text-decoration-none text-truncate d-block" style="font-size: 0.95rem; color: #0f6240 !important;">django-modern-rest</a>
+                        <span class="badge rounded-pill fw-normal" style="background-color: #f3f4f6; color: #374151; border: 1px solid #e5e7eb; font-size: 0.75rem;">0.0.1</span>
+                    </div>
+                    <p class="card-text small text-muted mb-0" style="display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;">Modern REST framework for Django with types and async support!</p>
+                </div>
+            </div>
+            <div class="card h-100 border rounded-3 custom-card-hover" style="border-color: #e5e7eb;">
+                <div class="card-body p-3 d-flex flex-column">
+                    <div class="d-flex justify-content-between align-items-start gap-2 mb-2">
+                        <a href="/packages/p/django-powercrud/" class="text-primary fw-medium text-decoration-none text-truncate d-block" style="font-size: 0.95rem; color: #0f6240 !important;">django-powercrud</a>
+                        <span class="badge rounded-pill fw-normal" style="background-color: #f3f4f6; color: #374151; border: 1px solid #e5e7eb; font-size: 0.75rem;">0.5.9</span>
+                    </div>
+                    <p class="card-text small text-muted mb-0" style="display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;">Advanced CRUD for perfectionists with deadlines.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="col-12 col-md-6 col-lg-4 col-xl-3">
+        <h2 class="h5 fw-bold mb-4">Latest Five Packages Added</h2>
+        <div class="d-flex flex-column gap-3">
+            <div class="card h-100 border rounded-3 custom-card-hover" style="border-color: #e5e7eb;">
+                <div class="card-body p-3 d-flex flex-column">
+                    <div class="d-flex justify-content-between align-items-start gap-2 mb-2">
+                        <a href="/packages/p/django-llms-txt/" class="text-primary fw-medium text-decoration-none text-truncate d-block" style="font-size: 0.95rem; color: #0f6240 !important;">django-llms-txt</a>
+                    </div>
+                </div>
+            </div>
+            <div class="card h-100 border rounded-3 custom-card-hover" style="border-color: #e5e7eb;">
+                <div class="card-body p-3 d-flex flex-column">
+                    <div class="d-flex justify-content-between align-items-start gap-2 mb-2">
+                        <a href="/packages/p/crispy-daisyui/" class="text-primary fw-medium text-decoration-none text-truncate d-block" style="font-size: 0.95rem; color: #0f6240 !important;">crispy-daisyui</a>
+                        <span class="badge rounded-pill fw-normal" style="background-color: #f3f4f6; color: #374151; border: 1px solid #e5e7eb; font-size: 0.75rem;">0.13.0</span>
+                    </div>
+                    <p class="card-text small text-muted mb-0" style="display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;">A daisyUI template pack for django-crispy-forms</p>
+                </div>
+            </div>
+            <div class="card h-100 border rounded-3 custom-card-hover" style="border-color: #e5e7eb;">
+                <div class="card-body p-3 d-flex flex-column">
+                    <div class="d-flex justify-content-between align-items-start gap-2 mb-2">
+                        <a href="/packages/p/django-paradedb/" class="text-primary fw-medium text-decoration-none text-truncate d-block" style="font-size: 0.95rem; color: #0f6240 !important;">django-paradedb</a>
+                        <span class="badge rounded-pill fw-normal" style="background-color: #f3f4f6; color: #374151; border: 1px solid #e5e7eb; font-size: 0.75rem;">0.4.0</span>
+                    </div>
+                    <p class="card-text small text-muted mb-0" style="display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;">Official extension to Django for use with ParadeDB</p>
+                </div>
+            </div>
+            <div class="card h-100 border rounded-3 custom-card-hover" style="border-color: #e5e7eb;">
+                <div class="card-body p-3 d-flex flex-column">
+                    <div class="d-flex justify-content-between align-items-start gap-2 mb-2">
+                        <a href="/packages/p/django-dynamic-serializer/" class="text-primary fw-medium text-decoration-none text-truncate d-block" style="font-size: 0.95rem; color: #0f6240 !important;">Django Dynamic Serializer</a>
+                        <span class="badge rounded-pill fw-normal" style="background-color: #f3f4f6; color: #374151; border: 1px solid #e5e7eb; font-size: 0.75rem;">0.1.0</span>
+                    </div>
+                    <p class="card-text small text-muted mb-0" style="display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;">Dynamically select which fields a Django REST Framework serializer returns per view, without duplicating serializer classes or over-fetching from the database.</p>
+                </div>
+            </div>
+            <div class="card h-100 border rounded-3 custom-card-hover" style="border-color: #e5e7eb;">
+                <div class="card-body p-3 d-flex flex-column">
+                    <div class="d-flex justify-content-between align-items-start gap-2 mb-2">
+                        <a href="/packages/p/drf-commons/" class="text-primary fw-medium text-decoration-none text-truncate d-block" style="font-size: 0.95rem; color: #0f6240 !important;">drf-commons</a>
+                        <span class="badge rounded-pill fw-normal" style="background-color: #f3f4f6; color: #374151; border: 1px solid #e5e7eb; font-size: 0.75rem;">1.0.2</span>
+                    </div>
+                    <p class="card-text small text-muted mb-0" style="display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;">Eliminates architectural repetition, enforces API consistency, and provides composable abstractions for building scalable, maintainable REST APIs using DRF</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="col-12 col-md-6 col-lg-4 col-xl-3">
+        <h2 class="h5 fw-bold mb-4">Random Five Packages</h2>
+        <div class="d-flex flex-column gap-3">
+            <div class="card h-100 border rounded-3 custom-card-hover" style="border-color: #e5e7eb;">
+                <div class="card-body p-3 d-flex flex-column">
+                    <div class="d-flex justify-content-between align-items-start gap-2 mb-2">
+                        <a href="/packages/p/django-db-log/" class="text-primary fw-medium text-decoration-none text-truncate d-block" style="font-size: 0.95rem; color: #0f6240 !important;">django-db-log</a>
+                        <span class="badge rounded-pill fw-normal" style="background-color: #f3f4f6; color: #374151; border: 1px solid #e5e7eb; font-size: 0.75rem;">2.2.1</span>
+                    </div>
+                    <p class="card-text small text-muted mb-0" style="display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;">This project is no longer updated. Please see https://sentry.io/ for its successor</p>
+                </div>
+            </div>
+            <div class="card h-100 border rounded-3 custom-card-hover" style="border-color: #e5e7eb;">
+                <div class="card-body p-3 d-flex flex-column">
+                    <div class="d-flex justify-content-between align-items-start gap-2 mb-2">
+                        <a href="/packages/p/django-multitenant/" class="text-primary fw-medium text-decoration-none text-truncate d-block" style="font-size: 0.95rem; color: #0f6240 !important;">Django-multitenant</a>
+                        <span class="badge rounded-pill fw-normal" style="background-color: #f3f4f6; color: #374151; border: 1px solid #e5e7eb; font-size: 0.75rem;">4.1.1</span>
+                    </div>
+                    <p class="card-text small text-muted mb-0" style="display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;">Python/Django support for distributed multi-tenant databases like Postgres+Citus</p>
+                </div>
+            </div>
+            <div class="card h-100 border rounded-3 custom-card-hover" style="border-color: #e5e7eb;">
+                <div class="card-body p-3 d-flex flex-column">
+                    <div class="d-flex justify-content-between align-items-start gap-2 mb-2">
+                        <a href="/packages/p/django-pods/" class="text-primary fw-medium text-decoration-none text-truncate d-block" style="font-size: 0.95rem; color: #0f6240 !important;">django-pods</a>
+                        <span class="badge rounded-pill fw-normal" style="background-color: #f3f4f6; color: #374151; border: 1px solid #e5e7eb; font-size: 0.75rem;">1.1.4</span>
+                    </div>
+                    <p class="card-text small text-muted mb-0" style="display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;">App Settings for Django</p>
+                </div>
+            </div>
+            <div class="card h-100 border rounded-3 custom-card-hover" style="border-color: #e5e7eb;">
+                <div class="card-body p-3 d-flex flex-column">
+                    <div class="d-flex justify-content-between align-items-start gap-2 mb-2">
+                        <a href="/packages/p/django-pinba/" class="text-primary fw-medium text-decoration-none text-truncate d-block" style="font-size: 0.95rem; color: #0f6240 !important;">django-pinba</a>
+                        <span class="badge rounded-pill fw-normal" style="background-color: #f3f4f6; color: #374151; border: 1px solid #e5e7eb; font-size: 0.75rem;">1.3.0</span>
+                    </div>
+                    <p class="card-text small text-muted mb-0" style="display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;">App for collect statistics from Django into PinbaEngine</p>
+                </div>
+            </div>
+            <div class="card h-100 border rounded-3 custom-card-hover" style="border-color: #e5e7eb;">
+                <div class="card-body p-3 d-flex flex-column">
+                    <div class="d-flex justify-content-between align-items-start gap-2 mb-2">
+                        <a href="/packages/p/orm-choices/" class="text-primary fw-medium text-decoration-none text-truncate d-block" style="font-size: 0.95rem; color: #0f6240 !important;">orm-choices</a>
+                        <span class="badge rounded-pill fw-normal" style="background-color: #f3f4f6; color: #374151; border: 1px solid #e5e7eb; font-size: 0.75rem;">1.0.0</span>
+                    </div>
+                    <p class="card-text small text-muted mb-0" style="display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;">Helpful decorators + utils for choice fields (Django choices or SQLAlchemy ChoiceType). Do choices the pythonic way.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="col-12 col-md-6 col-lg-4 col-xl-3">
+        <h2 class="h5 fw-bold mb-4">Most Liked Packages</h2>
+        <div class="d-flex flex-column gap-3">
+            <div class="card h-100 border rounded-3 custom-card-hover" style="border-color: #e5e7eb;">
+                <div class="card-body p-3 d-flex flex-column">
+                    <div class="d-flex justify-content-between align-items-start gap-2 mb-2">
+                        <a href="/packages/p/django-rest-framework/" class="text-primary fw-medium text-decoration-none text-truncate d-block" style="font-size: 0.95rem; color: #0f6240 !important;">Django REST Framework</a>
+                        <span class="badge rounded-pill fw-normal" style="background-color: #f3f4f6; color: #374151; border: 1px solid #e5e7eb; font-size: 0.75rem;">3.16.1</span>
+                    </div>
+                    <p class="card-text small text-muted mb-0" style="display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;">Web APIs for Django. 🎸</p>
+                </div>
+            </div>
+            <div class="card h-100 border rounded-3 custom-card-hover" style="border-color: #e5e7eb;">
+                <div class="card-body p-3 d-flex flex-column">
+                    <div class="d-flex justify-content-between align-items-start gap-2 mb-2">
+                        <a href="/packages/p/django-dbbackup/" class="text-primary fw-medium text-decoration-none text-truncate d-block" style="font-size: 0.95rem; color: #0f6240 !important;">django-dbbackup</a>
+                        <span class="badge rounded-pill fw-normal" style="background-color: #f3f4f6; color: #374151; border: 1px solid #e5e7eb; font-size: 0.75rem;">5.2.0</span>
+                    </div>
+                    <p class="card-text small text-muted mb-0" style="display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;">Backup and restore your Django database and media</p>
+                </div>
+            </div>
+            <div class="card h-100 border rounded-3 custom-card-hover" style="border-color: #e5e7eb;">
+                <div class="card-body p-3 d-flex flex-column">
+                    <div class="d-flex justify-content-between align-items-start gap-2 mb-2">
+                        <a href="/packages/p/django-imagekit/" class="text-primary fw-medium text-decoration-none text-truncate d-block" style="font-size: 0.95rem; color: #0f6240 !important;">django-imagekit</a>
+                        <span class="badge rounded-pill fw-normal" style="background-color: #f3f4f6; color: #374151; border: 1px solid #e5e7eb; font-size: 0.75rem;">6.1.0</span>
+                    </div>
+                    <p class="card-text small text-muted mb-0" style="display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;">Automated image processing for Django. Currently v6.0</p>
+                </div>
+            </div>
+            <div class="card h-100 border rounded-3 custom-card-hover" style="border-color: #e5e7eb;">
+                <div class="card-body p-3 d-flex flex-column">
+                    <div class="d-flex justify-content-between align-items-start gap-2 mb-2">
+                        <a href="/packages/p/django-debug-toolbar/" class="text-primary fw-medium text-decoration-none text-truncate d-block" style="font-size: 0.95rem; color: #0f6240 !important;">django-debug-toolbar</a>
+                        <span class="badge rounded-pill fw-normal" style="background-color: #f3f4f6; color: #374151; border: 1px solid #e5e7eb; font-size: 0.75rem;">6.2.0</span>
+                    </div>
+                    <p class="card-text small text-muted mb-0" style="display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;">A configurable set of panels that display various debug information about the current request/response.</p>
+                </div>
+            </div>
+            <div class="card h-100 border rounded-3 custom-card-hover" style="border-color: #e5e7eb;">
+                <div class="card-body p-3 d-flex flex-column">
+                    <div class="d-flex justify-content-between align-items-start gap-2 mb-2">
+                        <a href="/packages/p/django-guardian/" class="text-primary fw-medium text-decoration-none text-truncate d-block" style="font-size: 0.95rem; color: #0f6240 !important;">django-guardian</a>
+                        <span class="badge rounded-pill fw-normal" style="background-color: #f3f4f6; color: #374151; border: 1px solid #e5e7eb; font-size: 0.75rem;">3.3.0</span>
+                    </div>
+                    <p class="card-text small text-muted mb-0" style="display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;">Per object permissions for Django</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div></div></section>
+
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="text-white mt-auto">
+        <div class="py-4" style="background-color: #0c4b33;"> <!-- Approximation of oklch(39.3% 0.095 152.535) -->
+            <div class="container px-4 text-center">
+                <p class="small mb-0 opacity-75">
+                    Projects listed on Django Packages are third-party packages. They are not vetted nor endorsed by the Django Software Foundation. Use them at your own risk.
+                </p>
+            </div>
+        </div>
+        <div class="py-4 custom-bg-primary">
+            <div class="container px-4">
+                <div class="d-flex flex-wrap gap-4 justify-content-center small">
+                    <a href="#" class="text-white text-decoration-none d-flex align-items-center gap-2 opacity-75 custom-footer-link">
+                        <i class="ph-bold ph-github-logo"></i> Repo
+                    </a>
+                    <a href="#" class="text-white text-decoration-none d-flex align-items-center gap-2 opacity-75 custom-footer-link">
+                        <i class="ph-bold ph-question"></i> FAQ
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmxc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+  </body>
+</html>
